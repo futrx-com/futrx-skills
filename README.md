@@ -41,3 +41,24 @@ Add `--global` or `--project` to update only that scope.
 ```bash
 npx skills remove code-refactorer
 ```
+
+## project-engineering
+
+Scaffolds new projects and supports requirements, implementation, refactoring,
+review, and defensive audits across software stacks.
+
+### Install
+
+```bash
+npx skills add futrx-com/futrx-skills --skill project-engineering
+```
+
+Add `--global` to install it for your user account. In Codex, invoke the
+installed skill with `$project-engineering`.
+
+### Update or remove
+
+```bash
+npx skills update project-engineering
+npx skills remove project-engineering
+```

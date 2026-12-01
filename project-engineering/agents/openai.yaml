@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Engineering"
+  short_description: "Scaffold, improve, and review software projects"
+  default_prompt: "Use $project-engineering to scope, implement, and verify this project change."
